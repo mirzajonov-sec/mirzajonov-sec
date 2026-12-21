@@ -30,7 +30,7 @@ Velociraptor, Autopsy, Volatility, Wireshark, Ghidra, x32dbg, Seatbelt
 - [LetsDefend](https://app.letsdefend.io/user/maste220)
 
 ## Projects
-Investigation write-ups and lab notes will be added here.
-
+- **[Splunk SOC Detection Lab](https://github.com/mirzajonov-sec/splunk-soc-detection-lab)** — Splunk-based threat detection and incident analysis against real Cobalt Strike C2 post-exploitation artifacts. 1,482 events analyzed, 4 MITRE ATT&CK techniques detected (Account Manipulation, Service Install, Token Manipulation, Log Clearing), 3 documented detection gaps with root-cause analysis.
+- **[Windows Server GPO Hardening & Attack Simulation Lab](https://github.com/mirzajonov-sec/gpo-hardening-lab)** — Hands-on Active Directory hardening project via Group Policy, followed by a red-team style enumeration and credential-capture exercise against the hardened environment, with detection via Windows Security event logs.
 ## Contact
 [LinkedIn](https://www.linkedin.com/in/mirzajonov-sec) | [Telegram](https://t.me/mirzajonovsec)
